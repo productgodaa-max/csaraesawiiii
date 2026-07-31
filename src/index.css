@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Cairo:wght@400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fdf9ec;
+  --color-gold-100: #f8edc8;
+  --color-gold-200: #f0dd94;
+  --color-gold-300: #e8c874;
+  --color-gold-400: #dcc248;
+  --color-gold-500: #cbba2b;
+  --color-gold-600: #b66a26;
+  --color-gold-700: #8f5620;
+  --color-gold-800: #6b3f18;
+  --color-gold-900: #472a10;
+
+  --color-onyx-50: #f2f2f2;
+  --color-onyx-100: #d9d9d9;
+  --color-onyx-200: #a6a6a6;
+  --color-onyx-300: #737373;
+  --color-onyx-400: #404040;
+  --color-onyx-500: #1a1a1a;
+  --color-onyx-600: #141414;
+  --color-onyx-700: #0f0f0f;
+  --color-onyx-800: #0a0a0a;
+  --color-onyx-900: #050505;
+
+  --font-display: 'Playfair Display', 'Cairo', serif;
+  --font-arabic: 'Cairo', sans-serif;
+  --font-body: 'Montserrat', 'Cairo', sans-serif;
+}
+
+/* Base typography */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Cairo', 'Montserrat', sans-serif;
+  background-color: #050505;
+}
+
+.font-display {
+  font-family: 'Playfair Display', 'Cairo', serif;
+}
+
+/* Glassmorphism effect - dark luxury version */
+.glass {
+  background: rgba(26, 26, 26, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 55, 0.12);
+}
+
+/* Gold gradient text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f8edc8 0%, #cbba2b 45%, #b66a26 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Gradient animations */
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Pulse animation */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 3s ease-in-out infinite;
+}
+
+/* Gold glow effect */
+.glow-gold {
+  box-shadow: 0 0 30px rgba(203, 186, 43, 0.35);
+}
+
+.glow-gold-lg {
+  box-shadow: 0 0 70px rgba(203, 186, 43, 0.25);
+}
+
+/* Smooth transitions */
+* {
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Custom scrollbar - luxury dark */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b3922c;
+}
+
+/* Divider line gold */
+.divider-gold {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #d4af37, transparent);
+}
